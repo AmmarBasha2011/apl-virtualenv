@@ -1,0 +1,20 @@
+{
+  "name": "virtualenv",
+  "package": "virtualenv",
+  "version": "1.0.0",
+  "title": "مكتبة virtualenv — بيئات بايثون للغة APL",
+  "description": "بيئات بايثون. كلمات عربية للغة APL تلف حزمة virtualenv.",
+  "entry": "virtualenv_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "virtualenv"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "virtualenv"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-virtualenv"
+}
